@@ -24,7 +24,7 @@
       email: "aggi@gmail.com",
       connectionId: 2      
     },
-     2: {
+    2: {
       id: 2,
       username: "aggi",
       email: "aggi@gmail.com",

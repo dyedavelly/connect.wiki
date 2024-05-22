@@ -9,7 +9,7 @@
 + `/users/:userId`
   + `ProfileComponent`
 + `/users/:userId/connections`
-  + `connectionsIndex
+  + `connectionsIndex`
 + `/posts/new`
   + `PostForm`
 + `/posts/:postId`

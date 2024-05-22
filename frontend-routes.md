@@ -1,0 +1,18 @@
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/feed`
+  + `PostsIndex`
++ `/users/:userId`
+  + `ProfileComponent`
++ `/users/:userId/connections`
+  + `connectionsIndex
++ `/posts/new`
+  + `PostForm`
++ `/posts/:postId`
+  + `PostShow`
++ `/posts/:postId/edit`
+  + `PostForm`

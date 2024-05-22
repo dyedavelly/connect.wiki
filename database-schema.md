@@ -19,14 +19,13 @@
 | **column name**   | **data type** | **details**           |
 |:------------------|:----------|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `username`        | string    | not null                  |
-| `email`           | string    | not null                  |         
+| `user_id`         | bigint    | not null, foreign key     |        
 | `connection_id`   | bigint    | not null, foreign key     |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ `connection_id` references `users'
-+ index on `connection_id`
++ `user_id` references `users'
++ `connection_id` references `users`
 + `belongs_to :user`
 
 ## `posts`

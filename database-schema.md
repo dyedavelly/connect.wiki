@@ -64,7 +64,7 @@
 | `end_date`           | date      |                                |
 | `start_date`         | date      | not null                       |
 | `description`        | text      |                                |
-| `employment_type`    |           | not null                       |
+| `employment_type`    | string    | not null                       |
 | `is_current`         | boolean   | false                          |
 
 + `user_id` references `users`

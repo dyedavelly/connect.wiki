@@ -25,7 +25,7 @@
 + `PATCH /api/comments/:id` - edit a comment
 + `DELETE /api/comments/:id` - delete a comment
 
-### `connections'
+### `connections`
 + `GET /api/connections/:id` - returns all connections of a user
 
 

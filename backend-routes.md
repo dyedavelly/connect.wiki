@@ -15,9 +15,9 @@
 
 ### `POSTS`
 + `GET /api/posts/:id` - returns all posts of a specific user
-+ `POST /api/chirps` - creates a post
-+ `PATCH /api/chirps/:id` - edit a post
-+ `DELETE /api/chirps/:id` - delete a post
++ `POST /api/posts` - creates a post
++ `PATCH /api/posts/:id` - edit a post
++ `DELETE /api/posts/:id` - delete a post
 
 ### `comments`
 + `GET /api/comments/:id` - returns all comments of a specific post

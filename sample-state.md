@@ -3,30 +3,25 @@
   users: {
     1: {
       id: 1,
-      username: "aggi",
       email: "aggi@gmail.com",
     },
     2: {
       id: 2,
-      username: "moni",
       email: "moni@gmail.com",
     },
     3: {
       id: 3,
-      username: "lilly123",
       email: "lillyx@gmail.com",
     }
   },
   connections: {
     1: {
       id: 1,
-      username: "aggi",
       email: "aggi@gmail.com",
       connectionId: 2      
     },
     2: {
       id: 2,
-      username: "aggi",
       email: "aggi@gmail.com",
       connection_id: 3      
     }, 
@@ -52,6 +47,6 @@
     login: ["Incorrect username/password combination"],
     postForm: ["Post body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 1 }
 }
 ```

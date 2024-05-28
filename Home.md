@@ -1,6 +1,6 @@
 Welcome to the connect wiki!
 
-[Project Live Link](https://www.linkedin.com/)
+[Project Live Link](https://connect-k408.onrender.com/)
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
